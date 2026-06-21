@@ -54,7 +54,7 @@ The development repository stays separate so the public product surface can stay
 
 ### Visuals
 
-- curated LinkedIn-style visuals for launch and product storytelling
+- five curated LinkedIn-style slides for launch and product storytelling
 
 ## Repo structure
 
@@ -68,3 +68,12 @@ UtterIDE is being prepared for broader public launch.
 
 This public repo is the controlled product-facing package.
 
+## Current slide set
+
+The main public carousel set currently uses five slides:
+
+- `assets/linkedin/slide-01.png`
+- `assets/linkedin/slide-02.png`
+- `assets/linkedin/slide-03.png`
+- `assets/linkedin/slide-04.png`
+- `assets/linkedin/slide-05.png`
